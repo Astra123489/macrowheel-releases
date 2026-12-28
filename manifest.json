@@ -1,0 +1,30 @@
+{
+  "product": "macro-wheel",
+  "channel": "stable",
+  "version": "1.0.25",
+  "minimumSupportedVersion": "0.0.0",
+  "releaseDate": "2026-12-28",
+  "releaseNotes": "**macOS (Intel)**\n\n- Macro Wheel now ships for macOS: **Macro Wheel Studio**, **Macro Wheel Menu** and the `mw` command line.\n  The build is Intel-only (Apple Silicon runs it under Rosetta).\n- First launch: macOS will say it cannot verify the app. Open **System Settings -> Privacy & Security** and\n  click **Open Anyway** once for each application — the build is signed with a self-signed certificate, not\n  notarised by Apple.\n- **Macro Wheel Menu** needs Accessibility access (System Settings -> Privacy & Security -> Accessibility) to\n  work over DaVinci Resolve.\n- **Updates work on macOS too.** Studio checks for updates on launch, downloads the new package, verifies its\n  SHA-256 and replaces both applications in place; the previous version is kept and can be restored with\n  `mw update restore`.\n\n**Licensing**\n\n- A licence key now allows **three activations** (it was one).\n\n**Performance and fixes**\n\n- Hovering a slice no longer re-renders the whole Studio window.\n- The active-page indicator is now static instead of animating continuously, so it no longer keeps the GPU\n  busy.\n\n**Windows**\n\n- The Windows installer is unchanged in shape; this release adds the macOS package beside it.",
+  "configuration": {
+    "schemaVersion": 13,
+    "oldestMigratableVersion": 4
+  },
+  "platforms": {
+    "windows": {
+      "x86_64": {
+        "url": "https://github.com/Astra123489/macrowheel-releases/releases/download/v1.0.25/MacroWheel-1.0.25-Windows.exe",
+        "sha256": "30d5bf74935bd638a0bbb6fec29dfc6a464b0191844307a6b7b545c916f5814d",
+        "size": 44901244,
+        "signature": null
+      }
+    },
+    "macos": {
+      "x86_64": {
+        "url": "https://github.com/Astra123489/macrowheel-releases/releases/download/v1.0.25/MacroWheel-1.0.25-macOS.zip",
+        "sha256": "d3149cf538fa79509077978b16437fdc666595237682261fb178af0371816e89",
+        "size": 116898384,
+        "signature": null
+      }
+    }
+  }
+}
